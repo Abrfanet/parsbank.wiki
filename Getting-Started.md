@@ -28,7 +28,15 @@ mellat:
   username: REPLACE_MELLAT_USERNAME
   password: REPLACE_MELLAT_PASSWORD
   terminal_id: REPLACE_MELLAT_TERMINAL_ID
-  MIN_AMOUNT: 10000
+  min_amount: 10000
   callback_url: https://Your-Site.com/callback # Optional When Already Added to config/initializers
-
+zarinpal:
+   token: REPLACE_ZARINPAL_TOKEN
+   min_amount: 10000
+saman:
+   terminal_id: REPLACE_TERMINAL_ID
+   min_amount: 10000
+zibal:
+   token: REPLACE_ZIBAL_TOKEN
+   min_amount: 10000
 ```
