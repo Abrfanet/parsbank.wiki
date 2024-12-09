@@ -1,0 +1,34 @@
+Let Start to enjoy ParsBank Gem.
+
+# Ruby On Rails
+
+1. Add ParsBank gem to your Gemfile:
+
+`gem 'parsbank'`
+
+> in ParsBank gem we work on easy integration with difference rails versions so don't need add gem version
+
+2. Create config file inside `config/initializers` on rails application(for explain full arguments of configurations see [Configuration-Files](https://github.com/abrfanet/parsbank/wiki/Configuration-Files) page)
+
+```ruby
+ParsBank.configuration do |config|
+    config.callback_url = 'YOUR CALLBACK LOCATION FROM BANK Gateway https://example.com/CallBack'
+    config.secrets_path = Rails.root.join('config/bank_secrets.yaml') #PATH OF YOUR BANKS CREDITS like merchant id, username, password or token
+    # Model for store transactions
+    # Transaction model should have amount, status, bank_name, callback_url, authority_code or anything you need
+    config.model = Transaction 
+end
+```
+
+3. Put your bank credential in `config/bank_secrets.yaml` 
+
+```yaml
+mellat:
+  enabled: true
+  username: REPLACE_MELLAT_USERNAME
+  password: REPLACE_MELLAT_PASSWORD
+  terminal_id: REPLACE_MELLAT_TERMINAL_ID
+  MIN_AMOUNT: 10000
+  callback_url: https://Your-Site.com/callback # Optional When Already Added to config/initializers
+
+```
