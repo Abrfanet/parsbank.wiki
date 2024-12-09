@@ -54,3 +54,32 @@ zibal:
 
 ```
 
+5. Redirect user on checkout submit action
+
+```rails
+def checkout
+...Your Code...
+redirect_to url: ParsBank.redirect_to_gateway(amount: 200000, bank: 'saman')
+end
+```
+
+> You can use random bank name with 'random' key, every available bank in your secrets selected with priority of Health Check banks
+
+6. User Callbacks
+
+```rails
+def callback
+...Your Code...
+ParsBank.can_verify(params)
+...Your Code...
+end
+``` 
+can_verify def return an object of status payment
+**Success Example:**
+```json
+{id: 1234, status_message: :ok, status: 200, bank_status: 200}
+```
+**Failed Example:**
+```json
+{id: 1234, status_message: :nok, status: 401, bank_status: 50}
+```
