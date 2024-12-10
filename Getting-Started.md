@@ -59,7 +59,7 @@ zibal:
 ```rails
 def checkout
 ...Your Code...
-redirect_to url: ParsBank.redirect_to_gateway(amount: 200000, bank: 'saman')
+redirect_to html: ParsBank.redirect_to_gateway(amount: 200000, bank: 'saman')
 end
 ```
 
@@ -84,3 +84,4 @@ end
 ```ruby
 {id: 1234, status_message: :nok, status: 401, bank_status: 50, bank_name: 'resalat'}
 ```
+
