@@ -74,12 +74,13 @@ ParsBank.can_verify(params)
 ...Your Code...
 end
 ``` 
-can_verify def return an object of status payment
-**Success Example:**
-```json
-{id: 1234, status_message: :ok, status: 200, bank_status: 200}
+```can_verify``` function return an object of status payment
+
+**✅ Success Example:**
+```ruby
+{id: 1234, status_message: :ok, status: 200, bank_status: 200, bank_name: 'resalat'}
 ```
-**Failed Example:**
-```json
-{id: 1234, status_message: :nok, status: 401, bank_status: 50}
+**❌ Failed Example:**
+```ruby
+{id: 1234, status_message: :nok, status: 401, bank_status: 50, bank_name: 'resalat'}
 ```
