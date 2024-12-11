@@ -13,14 +13,14 @@ Let Start to enjoy ParsBank Gem.
 ```ruby
 ParsBank.configuration do |config|
     config.callback_url = 'YOUR CALLBACK LOCATION FROM BANK Gateway https://example.com/CallBack'
-    config.secrets_path = Rails.root.join('config/bank_secrets.yaml') #PATH OF YOUR BANKS CREDITS like merchant id, username, password or token
+    config.secrets_path = Rails.root.join('config/bank_secrets.yml') #PATH OF YOUR BANKS CREDITS like merchant id, username, password or token
     # Model for store transactions
     # Transaction model should have amount, status, bank_name, callback_url, authority_code or anything you need
     config.model = Transaction 
 end
 ```
 
-3. Put your bank credential in `config/bank_secrets.yaml` 
+3. Put your bank credential in `config/bank_secrets.yml` 
 
 ```yaml
 mellat:
