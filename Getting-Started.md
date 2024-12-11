@@ -44,7 +44,7 @@ zibal:
 4. In your checkout page view use ParsBank.list_payment_gateways
 ```erb
 <ul>
-    <% ParsBank.list_payment_gateways.each do |lpg| %>
+    <% ParsBank.available_gateways_list.each do |lpg| %>
        <li>
          <input type="radio" name="selected_bank" value="<%= lpg.name %>">
          <label for="<%= lpg.name %>"><%= lpg.name %></label>
