@@ -11,7 +11,7 @@ Let Start to enjoy ParsBank Gem.
 2. Create config file inside `config/initializers` on rails application(for explain full arguments of configurations see [Configuration-Files](https://github.com/abrfanet/parsbank/wiki/Configuration-Files) page)
 
 ```ruby
-ParsBank.configuration do |config|
+ParsBank.configure do |config|
     config.callback_url = 'YOUR CALLBACK LOCATION FROM BANK Gateway https://example.com/CallBack'
     config.secrets_path = Rails.root.join('config/bank_secrets.yml') #PATH OF YOUR BANKS CREDITS like merchant id, username, password or token
     # Model for store transactions
